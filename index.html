@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sorteio Futurista</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="painel-sorteio">
+    <h1>🔮 Sorteio R$200 e R$100</h1>
+
+    <input type="text" id="nome" placeholder="Digite seu nome" />
+    <select id="numero"></select>
+
+    <button onclick="cadastrar()">Cadastrar</button>
+
+    <div class="ocupados">
+      <strong>Números ocupados:</strong>
+      <span id="ocupados">Nenhum</span>
+    </div>
+
+    <button class="botao-sorteio" onclick="sortear()">🎲 Iniciar Sorteio</button>
+
+    <div id="roleta-container">
+      <div id="roleta"></div>
+    </div>
+
+    <div class="resultado" id="resultado"></div>
+  </div>
+
+  <audio id="audioRoleta"
+    src="https://actions.google.com/sounds/v1/alarms/digital_watch_alarm_long.ogg"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
